@@ -64,7 +64,7 @@
     }
 }
 
-@media (max-height: 850px) {
+@media (max-height: 720px) {
     .ctContent{
         height: 100%;
     }
