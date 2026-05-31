@@ -53,7 +53,6 @@
 @media (max-width: 576px) {
     .ctContent{
         width: 90%;
-        /* height: 100%; */
         padding: 120px 0 50px 0;
     }
     .txtTitle{
@@ -64,7 +63,7 @@
     }
 }
 
-@media (max-height: 720px) {
+@media (max-width: 390px) {
     .ctContent{
         height: 100%;
     }
@@ -77,9 +76,6 @@
     .txtParagraph, .btTalks{
         font-size: var(--font-xxxsmall);
     }
-    /* .ctContent{
-        height: 100%;
-    } */
 }
 
 @media (max-width: 992px) and (orientation: landscape) {
