@@ -1,5 +1,5 @@
 import styles from './TalkCard.module.css'
-import ico_talks from '../../../public/img/icons/talks.svg'
+import ico_talks from '/img/icons/talks.svg'
 
 function TalkCard({ talkData, buttonText }) {
   return (
