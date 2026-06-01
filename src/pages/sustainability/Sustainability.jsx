@@ -11,14 +11,14 @@ import { translations } from '../../translations'
 function Sustainability() {
 
   const { language } = useLanguage();
-    const t = translations[language].green; 
+  const t = translations[language].green; 
 
   return (
     <div className={styles.ctSustainability}>
       <Divisor position="up"/>
       <Navbar/>
       <main className={styles.ctContent}>
-        <p className={styles.txtTitle}>{t.title}</p>
+        <h3 className={styles.txtTitle}>{t.title}</h3>
         <p className={styles.txtParagraph}>{t.paragraph_one}</p>
         <p className={styles.txtParagraph}>{t.paragraph_two}</p>
         <p className={styles.txtParagraph}>{t.paragraph_three}</p>

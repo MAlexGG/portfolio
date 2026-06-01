@@ -8,6 +8,7 @@ import Pedagogical from "../pages/pedagogical/Pedagogical"
 import Project from "../pages/project/Project"
 import Professional from "../pages/professional/Professional"
 import NotFound from "../pages/notfound/NotFound"
+import Talks from "../pages/talks/Talks"
 
 const router = createHashRouter([
   { path:"/", element:<App/> },
@@ -18,6 +19,7 @@ const router = createHashRouter([
   { path:"/project/:id", element:<Project/> },
   { path:"/tools", element:<Tools/> },
   { path:"/sustainability", element:<Sustainability/>},
+  { path:"/talks", element:<Talks/>},
   { path:"*", element:<NotFound/> }
 ])
  

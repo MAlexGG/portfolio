@@ -42,6 +42,57 @@
         "alt_green_host": "Este sitio web está alojado en un servidor que usa energía verde, revisado por thegreenwebfoundation.org",
         "alt_carbon_calculator": "Website carbon calculator califica esta página como más limpia que el 97% de las páginas web probadas."
     },
+    "talks": {
+        "title": "CHARLAS, MESAS REDONDAS Y PODCASTS",
+        "button": "Enlace del Evento",
+        "list":[
+            {
+                "id": "1",
+                "name": "Reskilling en el sector digital",
+                "tag": "Charla",
+                "event": "Saló de l'Ocupació Barcelona & Factoría F5",
+                "collaborators": "Noelia Torres",
+                "link": "https://www.linkedin.com/posts/factoriaf5_ocupacio23-activity-7113111137713311746-lP7g?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAKgbd0BUCKJ3pgsN-NoUjG0a1QOJoIjQkk",
+                "date": "10/2023"
+            },
+            {
+                "id": "2",
+                "name": "Igualdad de género en la tecnología",
+                "tag": "Podcast",
+                "event": "Thoughtworks",
+                "collaborators": "Nicole Btesh, Sara Simon, Laura Rodríguez",
+                "link": "https://www.thoughtworks.com/es-es/insights/podcasts/tecnologia-y-negocios/igualdad-de-genero-en-la-tecnologia?utm_source=linkedin-an&utm_medium=social-organic&utm_campaign=pod-igualdad-de-genero_2023-11&gh_src=d8e4908b1",
+                "date": "11/2023"
+            },
+            {
+                "id": "3",
+                "name": "Green Software",
+                "tag": "Charla",
+                "event": "FemCoders Club & Factorial",
+                "collaborators": "",
+                "link": "https://www.linkedin.com/posts/magalarza_greensoftware-webdevelopment-ugcPost-7197537433456885760-cXhG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAKgbd0BUCKJ3pgsN-NoUjG0a1QOJoIjQkk",
+                "date": "05/2024"
+            },
+            {
+                "id": "4",
+                "name": "Oportunidades y retos de la mujer en el sector tecnológico",
+                "tag": "Mesa Redonda",
+                "event": "Factoría F5 & Endesa",
+                "collaborators": "Silvia Dvorak, Sonia Ruiz, Shima Naderi, Sara Terán, Gabriela Barajas",
+                "link": "https://www.linkedin.com/posts/factoriaf5_hoy-hemos-celebrado-en-el-espai-endesa-de-activity-7338567035666235392-bajF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAAKgbd0BUCKJ3pgsN-NoUjG0a1QOJoIjQkk",
+                "date": "06/2025"
+            },
+            {
+                "id": "5",
+                "name": "Desde el ingreso hasta el impacto: las trayectorias de las mujeres en la tecnología",
+                "tag": "Mesa Redonda",
+                "event": "Thoughtworks & Factoría F5",
+                "collaborators": "Nicole Btesh, Rosa Palli, Noelia Torres, Jessica Arroyo",
+                "link": "https://www.linkedin.com/pulse/from-entry-impact-womens-journeys-tech-nicole-btesh-750xe/?trackingId=zX2coz5zv8wTMMB7gjmn9A%3D%3D",
+                "date": "03/2026"
+            }
+        ]
+    },
     "notfound": {
         "title": "Página no encontrada"
     },

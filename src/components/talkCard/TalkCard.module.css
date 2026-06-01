@@ -1,0 +1,88 @@
+.ctTalkCard{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    background-color: var(--color-secondary);
+    color: var(--color-main);
+    padding: 20px;
+    position: relative;
+}
+
+.ctHeading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.txtTitle{
+    font-size: var(--font-xxxsmall);
+    text-align: center;
+    font-family: var(--font-secondary);
+}
+
+.txtParagraph{
+   font-family: var(--font-secondary);
+   text-align: center;
+}
+
+.txtTag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px 12px;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--color-main);
+    color: var(--color-secondary);
+}
+
+.btLink{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--color-secondary);
+    border: 1px solid var(--color-main);
+    padding: 10px;
+    cursor: pointer;
+}
+.btLink p{
+    font-family: var(--font-secondary);
+    color: var(--color-main);
+}
+
+.imgLinkedin{
+    width: auto;
+    height: 20px;
+    filter: var(--filter-main);
+}
+
+.btLink:hover{
+    background-color: var(--color-main);
+    border: 1px solid var(--color-secondary);
+}
+
+.btLink:hover p{
+    color: var(--color-secondary);
+}
+
+.btLink:hover .imgLinkedin{
+    filter: none;
+}
+
+.txtPosition{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: var(--font-xxxxsmall);
+}
+
+.txtCollaborators{
+    font-family: var(--font-secondary);
+    font-size: var(--font-xxxxsmall);
+}

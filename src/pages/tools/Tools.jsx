@@ -3,11 +3,17 @@ import Navbar from '../../components/navbar/Navbar'
 import Divisor from '../../components/divisor/Divisor'
 import { useLanguage } from '../../context/LanguageContext'
 import { translations } from '../../translations'
+import { useNavigate } from 'react-router-dom'
 
 function Tools() {
 
   const { language } = useLanguage();
   const t = translations[language].tools;
+  const navigate = useNavigate();
+
+  const goTalks = () => {
+    navigate("/talks")
+  }
 
   return (
     <div className={styles.ctTools}>
@@ -19,7 +25,7 @@ function Tools() {
         <p className={styles.txtParagraph}>{t.paragraph_two}</p>
         <p className={styles.txtParagraph}>{t.paragraph_three}</p>
         <p className={styles.txtParagraph}>{t.paragraph_four_start}  
-          <button className={styles.btTalks}>
+          <button className={styles.btTalks} onClick={goTalks}>
             <strong>{t.button_talks}</strong>
           </button>
           {t.paragraph_four_end}

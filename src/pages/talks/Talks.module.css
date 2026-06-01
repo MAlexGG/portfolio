@@ -1,0 +1,101 @@
+.ctTalks{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-main);
+    width: 100vw;
+    animation: fadeIn 5s;
+    -webkit-animation: fadeIn 5s;
+    -moz-animation: fadeIn 5s;
+    -o-animation: fadeIn 5s;
+    -ms-animation: fadeIn 5s;
+}
+
+.ctContent{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 80%;
+    margin: 60px 0;
+}
+
+.txtTitle{
+    font-size: var(--font-medium);
+    margin: 2%;
+    text-align: center;
+    font-weight: 400;
+}
+
+.ctTalkCards{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 300px);
+    gap: 20px;   
+    justify-content: center;
+}
+
+/* Media Queries */
+@media (max-width: 576px) {
+    .ctContent{
+        height: 100%;
+        margin-top: 120px;
+    }
+    .txtTitle{
+        font-size: var(--font-xsmall);
+    }
+    .txtParagraph{
+        font-size: var(--font-xxxsmall);
+    }
+}
+
+@media (max-height: 576px) {
+    .txtTitle{
+        font-size: var(--font-xsmall);
+    }
+    .txtParagraph{
+        font-size: var(--font-xxxsmall);
+    }
+}
+
+@media (max-width: 992px) and (orientation: landscape) {
+    .ctContent{
+        width: 90%;
+    }
+}
+
+@media (min-height: 768px) and (orientation: landscape){
+    .ctContent{
+        height: 100vh;
+    }
+}
+
+
+/* Fade in effect */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@-moz-keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@-webkit-keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

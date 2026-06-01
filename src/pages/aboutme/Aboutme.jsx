@@ -26,7 +26,7 @@ function Aboutme() {
         <Divisor position="up"/>
         <Contact/>
         <main className={styles.ctContentAbout}>
-          <p className={styles.txtTitle}>{t.title}</p>
+          <h3 className={styles.txtTitle}>{t.title}</h3>
           <p className={styles.txtParagraph}>{t.paragraph_one}</p>
           <p className={styles.txtParagraph}>{t.paragraph_two}</p>
           <p className={styles.txtParagraph}>{t.paragraph_three_start}

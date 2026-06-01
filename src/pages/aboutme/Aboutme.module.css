@@ -25,6 +25,7 @@
 .txtTitle{
     font-size: var(--font-medium);
     margin: 2%;
+    font-weight: 400;
 }
 
 .txtParagraph{
