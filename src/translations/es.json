@@ -252,7 +252,7 @@
                 },
                 "23": {
                 "subtitle": "gráficos de datos covid-19",
-                "description": "Disease Report es un panel de control moderno e interactivo, desarrollado con React, que visualiza datos globales de COVID-19 mediante mapas, gráficos y estadísticas dinámicas. El proyecto se centra en la visualización de datos, la accesibilidad y el diseño responsivo. Utiliza la API https://disease.sh/docs/ y fue diseñado con Stitch AI y Figma para su ajuste y prototipado. El diseño se modificó ligeramente durante el desarrollo. Emplea las bibliotecas de gráficos MUI de React y mapas sencillos. Está desarrollado con una arquitectura basada en componentes, ya que el proyecto no está diseñado para crecer. Fue concebido teniendo en cuenta los principios de accesibilidad, especialmente en la visualización de mapas, que utiliza colores y patrones."
+                "description": "Disease Report es un panel de control moderno e interactivo, desarrollado con React, que visualiza datos globales de COVID-19 mediante mapas, gráficos y estadísticas dinámicas. El proyecto se centra en la visualización de datos, la accesibilidad y el diseño responsivo. Utiliza la API https://disease.sh/docs/ y fue diseñado con Stitch AI y Figma para su ajuste y prototipado. El diseño se modificó ligeramente durante el desarrollo. Emplea las bibliotecas de React's MUI chart y react-simple-maps. Está desarrollado con una arquitectura basada en componentes, ya que el proyecto no está diseñado para crecer. Fue concebido teniendo en cuenta los principios de accesibilidad, especialmente en la visualización de mapas, que utiliza colores y patrones."
                 }
             }
         }}
