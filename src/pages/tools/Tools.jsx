@@ -12,7 +12,7 @@ function Tools() {
   const navigate = useNavigate();
 
   const goTalks = () => {
-    navigate("/talks")
+    navigate("/outreach-community")
   }
 
   return (

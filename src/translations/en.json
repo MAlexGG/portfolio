@@ -29,8 +29,8 @@
         "paragraph_two": "For UI design, I use tools such as Adobe Illustrator, Photoshop, and Figma. In agile workflows, I rely on Jira and Trello. My development stack includes HTML5, CSS3, JavaScript, React, Next.js, PHP, Laravel, Java, Spring Boot, Python, MySQL, PostgreSQL, Node.js, JWT and more. For testing, I use Jest, React Testing Library, Vitest, PHPUnit, and JUnit, and most of my projects are available on GitHub.",
         "paragraph_three": "To assess accessibility, I use Axe DevTools and PageSpeed Insights, and to evaluate sustainability, I rely on Digital Beacon and the Website Carbon Calculator.",
         "paragraph_four_start": "I have also participated in ",
-        "button_talks": "talks, roundtables and podcasts",
-        "paragraph_four_end": " which has allowed me to develop my technical communication and knowledge dissemination skills in multidisciplinary environments, including developers, designers and people without technical knowledge."
+        "button_talks": "outreach and community",
+        "paragraph_four_end": " engagement events, which has allowed me to develop my technical communication and knowledge dissemination skills in multidisciplinary environments, including developers, designers and people without technical knowledge."
     },
     "green": {
         "title": "GREEN SOFTWARE",
@@ -43,7 +43,7 @@
         "alt_carbon_calculator": "The website carbon calculator rate this page as cleaner than 97% of web pages tested. "
     },
     "talks": {
-        "title": "TALKS, ROUNDTABLES & PODCASTS",
+        "title": "OUTREACH AND COMMUNITY",
         "button": "Event Link",
         "list":[
             {
@@ -75,6 +75,15 @@
             },
             {
                 "id": "4",
+                "name": "From Architect to Web Developer",
+                "tag": "Interview",
+                "event": "Codemotion",
+                "collaborators": "Natalia de Pablo Garcia",
+                "link": "https://www.codemotion.com/magazine/es/soft-skill-es/diversidad/maria-alexandra-galarza-de-arquitecta-a-desarrolladora-web/",
+                "date": "02/2025"
+            },
+            {
+                "id": "5",
                 "name": "Opportunities and challenges for women in the technology sector",
                 "tag": "Roundtable",
                 "event": "Factoría F5 & Endesa",
@@ -83,7 +92,7 @@
                 "date": "06/2025"
             },
             {
-                "id": "5",
+                "id": "6",
                 "name": "From entry to impact: women's journeys in Tech",
                 "tag": "Roundtable",
                 "event": "Thoughtworks & Factoría F5",

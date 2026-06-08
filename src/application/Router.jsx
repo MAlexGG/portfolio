@@ -19,7 +19,7 @@ const router = createHashRouter([
   { path:"/project/:id", element:<Project/> },
   { path:"/tools", element:<Tools/> },
   { path:"/sustainability", element:<Sustainability/>},
-  { path:"/talks", element:<Talks/>},
+  { path:"/outreach-community", element:<Talks/>},
   { path:"*", element:<NotFound/> }
 ])
  

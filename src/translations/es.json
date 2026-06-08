@@ -28,9 +28,9 @@
         "paragraph_one": "He completado varios bootcamps y cursos donde aprendí a gestionar proyectos con metodologías ágiles y a aplicar los principios SOLID, desarrollar con TDD y realizar pruebas unitarias y de integración. También obtuve un certificado en Diseño UX y tengo credenciales en Green Software, ya que el desarrollo y la programación sostenible son áreas que me apasionan.",
         "paragraph_two": "Para el diseño de interfaz de usuario, utilizo herramientas como Adobe Illustrator, Photoshop y Figma. En flujos de trabajo ágiles, utilizo Jira y Trello. Mi stack de desarrollo incluye HTML5, CSS3, JavaScript, React, Next.js, PHP, Laravel, Java, Spring Boot, Python, MySQL, PostgreSQL, Node.js, JWT y más. Para tests, utilizo Jest, React Testing Library, Vitest, PHPUnit y JUnit, y la mayoría de mis proyectos están disponibles en GitHub.",
         "paragraph_three": "Para evaluar la accesibilidad, uso Axe DevTools y PageSpeed Insights, y para evaluar la sostenibilidad, confío en Digital Beacon y Website Carbon Calculator.",
-        "paragraph_four_start": "También he participado en ",
-        "button_talks": "charlas, mesas redondas y podcasts",
-        "paragraph_four_end": " lo cual me ha permitido desarrollar mis habilidades de comunicación técnica y difusión de conocimientos en entornos multidisciplinarios, incluyendo desarrolladores, diseñadores y personas sin conocimientos técnicos."
+        "paragraph_four_start": "También he participado en eventos centrados en la ",
+        "button_talks": "divulgación y comunidad",
+        "paragraph_four_end": " tecnológica, lo cual me ha permitido desarrollar mis habilidades de comunicación técnica y difusión de conocimientos en entornos multidisciplinarios, incluyendo desarrolladores, diseñadores y personas sin conocimientos técnicos."
     },
     "green": {
         "title": "SOFTWARE VERDE",
@@ -43,7 +43,7 @@
         "alt_carbon_calculator": "Website carbon calculator califica esta página como más limpia que el 97% de las páginas web probadas."
     },
     "talks": {
-        "title": "CHARLAS, MESAS REDONDAS Y PODCASTS",
+        "title": "DIVULGACIÓN Y COMUNIDAD",
         "button": "Enlace del Evento",
         "list":[
             {
@@ -75,6 +75,15 @@
             },
             {
                 "id": "4",
+                "name": "De arquitecta a desarrolladora web",
+                "tag": "Entrevista",
+                "event": "Codemotion",
+                "collaborators": "Natalia de Pablo Garcia",
+                "link": "https://www.codemotion.com/magazine/es/soft-skill-es/diversidad/maria-alexandra-galarza-de-arquitecta-a-desarrolladora-web/",
+                "date": "02/2025"
+            },
+            {
+                "id": "5",
                 "name": "Oportunidades y retos de la mujer en el sector tecnológico",
                 "tag": "Mesa Redonda",
                 "event": "Factoría F5 & Endesa",
@@ -83,7 +92,7 @@
                 "date": "06/2025"
             },
             {
-                "id": "5",
+                "id": "6",
                 "name": "Desde el ingreso hasta el impacto: las trayectorias de las mujeres en la tecnología",
                 "tag": "Mesa Redonda",
                 "event": "Thoughtworks & Factoría F5",
