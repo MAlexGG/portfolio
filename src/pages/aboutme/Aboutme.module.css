@@ -50,6 +50,8 @@
     border-bottom: 3px solid;
     font-size: var(--font-xxsmall);
     cursor: pointer;
+    animation: pulse 1.5s ease-in-out infinite;
+    transform-origin: center;
 }
 
 .btTools:hover{
@@ -129,4 +131,18 @@
     100% {
         opacity: 1;
     }
+}
+
+/* Pulse effect */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: 0.75;
+  }
 }
