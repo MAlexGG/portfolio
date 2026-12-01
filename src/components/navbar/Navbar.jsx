@@ -1,6 +1,7 @@
 /* eslint-disable react/prop-types */
 import home from '/img/icons/home.svg'
 import tools from "/img/icons/tools.svg";
+import edu from "/img/icons/edu.svg";
 import projects from "/img/icons/projects.svg";
 import green from "/img/icons/green.svg";
 import styles from './Navbar.module.css'
@@ -18,6 +19,7 @@ function Navbar({background}) {
         <InternalLink link="/aboutme" image={home} alt="navigation to about me page" text={t.home} background={background}/>
         <InternalLink link="/projects" image={projects} alt="navigation to projects page" text={t.projects} background={background}/>
         <InternalLink link="/tools" image={tools} alt="navigation to tools page" text={t.tools} background={background}/>
+        <InternalLink link="/education" image={edu} alt="navigation to education page" text={t.edu} background={background}/>
         <InternalLink link="/sustainability" image={green} alt="navigation to green page" text={t.green} background={background}/>
         <div className={styles.ctLangToggle}>
           <LangToggle/>

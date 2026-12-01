@@ -3,6 +3,7 @@ import App from "../App"
 import Aboutme from "../pages/aboutme/Aboutme"
 import Projects from "../pages/projects/Projects"
 import Tools from "../pages/tools/Tools"
+import Education from "../pages/education/Education"
 import Sustainability from "../pages/sustainability/Sustainability"
 import Pedagogical from "../pages/pedagogical/Pedagogical"
 import Project from "../pages/project/Project"
@@ -20,6 +21,7 @@ const router = createHashRouter([
   { path:"/tools", element:<Tools/> },
   { path:"/sustainability", element:<Sustainability/>},
   { path:"/outreach-community", element:<Talks/>},
+  { path:"/education", element:<Education/>},
   { path:"*", element:<NotFound/> }
 ])
  

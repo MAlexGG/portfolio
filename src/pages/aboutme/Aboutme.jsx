@@ -18,6 +18,10 @@ function Aboutme() {
     navigate("/tools")
   }
 
+  const goEducation = () => {
+    navigate("/education")
+  }
+
   const { language } = useLanguage();
   const t = translations[language].aboutme;
 
@@ -28,7 +32,11 @@ function Aboutme() {
         <main className={styles.ctContentAbout}>
           <h3 className={styles.txtTitle}>{t.title}</h3>
           <p className={styles.txtParagraph}>{t.paragraph_one}</p>
-          <p className={styles.txtParagraph}>{t.paragraph_two}</p>
+          <p className={styles.txtParagraph}>{t.paragraph_two_start}
+            <button className={styles.btTools} onClick={goEducation}>
+              <strong>{t.training_button}</strong>
+            </button>
+          {t.paragraph_two_end}</p>
           <p className={styles.txtParagraph}>{t.paragraph_three_start}
             <button className={styles.btTools} onClick={goTools}>
               <strong>{t.tools_button}</strong>

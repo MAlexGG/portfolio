@@ -11,17 +11,26 @@
         "projects": "proyectos",
         "tools": "tic",
         "green": "verde",
+        "edu": "edu",
         "refresh": "refrescar"
     },
     "aboutme": {
         "title": "ACERCA DE MÍ",
         "paragraph_one": "¡Hola! Soy Alexandra, desarrolladora Full-Stack e instructora técnica, con experiencia previa en arquitectura y gestión de proyectos. Mi trayectoria, desde el diseño de espacios físicos hasta la creación de productos digitales, ha moldeado mi pensamiento analítico, mi creatividad y un enfoque centrado en el usuario.",
-        "paragraph_two": "Diseño e imparto formación en desarrollo web, creo contenido educativo digital basado en el aprendizaje activo y actúo como mentora de desarrolladores junior, fomentando su autonomía y su capacidad para resolver problemas.",
+        "paragraph_two_start": "Diseño e imparto ",
+        "training_button": "formación",
+        "paragraph_two_end": "en desarrollo web, creo contenido educativo digital basado en el aprendizaje activo y actúo como mentora de desarrolladores junior, fomentando su autonomía y su capacidad para resolver problemas.",
         "paragraph_three_start": "Con estos conocimientos, habilidades y las ",
         "tools_button": "herramientas",
         "paragraph_three_end": " que manejo, siento que puedo aportar a crear productos digitales y experiencias de aprendizaje con propósito, que respondan a necesidades sociales reales y promuevan un futuro más inclusivo y sostenible.",
         "projects_button": "PROYECTOS",
         "h1": "María Alexandra Galarza Gallardo - Portafolio"
+    },
+    "education": {
+        "title": "EDUCACIÓN Y FORMACIÓN",
+        "paragraph_one": "Diseño y estructuro programas formativos de desarrollo web, definiendo syllabus, contenidos, itinerarios y objetivos de aprendizaje. Creo actividades, talleres, proyectos y materiales didácticos, tanto digitales como presenciales, incorporando pedagogía activa, gamificación y aprendizaje basado en proyectos. Desarrollo sistemas de evaluación por competencias para acompañar y medir la evolución del alumnado.",
+        "paragraph_two": "Soy formadora referente del programa FemCoders de Barcelona, especializado en desarrollo web con IA, uno de los bootcamps de Factoría F5 con mejores resultados de inserción laboral tecnológica en los últimos años.",
+        "paragraph_three": "Utilizo Moodle para estructurar itinerarios, gestionar contenidos, actividades, evaluaciones y seguimiento del aprendizaje, complementándolo con herramientas como Notion y GitHub Classroom para la planificación, colaboración y evaluación de proyectos."
     },
     "tools": {
         "title": "TECNOLOGÍAS Y HERRAMIENTAS",
