@@ -272,6 +272,10 @@
                 "23": {
                 "subtitle": "covid-19 data charts",
                 "description": "Disease Report is a modern, interactive dashboard built with React that visualizes global COVID-19 data using maps, charts, and dynamic statistics. The project focuses on data visualization, accessibility, and responsive design. It uses the https://disease.sh/docs/ API and was designed with Stitch AI and Figma for fine-tuning and prototyping. The design was slightly modified during development. It utilizes React's MUI chart libraries and react-simple-maps. It is developed using a component-based architecture, as the project is not intended to grow. It was conceived with accessibility principles in mind, particularly in the map visualization, which uses colors and patterns."
+                },
+                "24": {
+                "subtitle": "femcoders moodle",
+                "description": "Fem Coders is a custom course format for Moodle 5.2.2, built with PHP, Moodle’s course format APIs, Mustache templates, and CSS. It organizes courses into modules and nested topics, with a welcome section, horizontal module navigation, and Moodle’s native activities and resources. The format supports section editing and Moodle’s AJAX editor, and adds a branded interface with dark and light theme styling, responsive course content, and keyboard focus indicators. It also provides optional visual enhancements for the separate Attendance plugin."
                 }
             }
         }

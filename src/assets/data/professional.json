@@ -228,7 +228,17 @@
             "website": "https://malexgg.github.io/disease-report",
             "repository": "https://github.com/MAlexGG/disease-report.git",
             "category": "professional-personal"
+        },
+        {
+            "id": "24",
+            "title": "Femcoders plataform",
+            "team": "María Alexandra Galarza",
+            "img": "moodle_femcoders.png",
+            "prototype": "",
+            "repository": "https://github.com/MAlexGG/moodle-femcoders.git",
+            "category": "professional-personal"
         }
+
 
     ]
 }

@@ -271,6 +271,10 @@
                 "23": {
                 "subtitle": "gráficos de datos covid-19",
                 "description": "Disease Report es un panel de control moderno e interactivo, desarrollado con React, que visualiza datos globales de COVID-19 mediante mapas, gráficos y estadísticas dinámicas. El proyecto se centra en la visualización de datos, la accesibilidad y el diseño responsivo. Utiliza la API https://disease.sh/docs/ y fue diseñado con Stitch AI y Figma para su ajuste y prototipado. El diseño se modificó ligeramente durante el desarrollo. Emplea las bibliotecas de React's MUI chart y react-simple-maps. Está desarrollado con una arquitectura basada en componentes, ya que el proyecto no está diseñado para crecer. Fue concebido teniendo en cuenta los principios de accesibilidad, especialmente en la visualización de mapas, que utiliza colores y patrones."
+                },
+                "24": {
+                "subtitle": "moodle para femcoders",
+                "description": "Fem Coders es un formato de curso personalizado para Moodle 5.2.2, desarrollado mediante PHP, las API de formatos de curso de Moodle, plantillas Mustache y CSS. Organiza los cursos en módulos y temas anidados, e incluye una sección de bienvenida, navegación horizontal entre módulos, así como las actividades y recursos nativos de Moodle. Este formato permite la edición de secciones y es compatible con el editor AJAX de Moodle; además, incorpora una interfaz con identidad visual propia —que ofrece temas claro y oscuro—, contenido adaptable (responsive) e indicadores de enfoque para la navegación mediante teclado. Asimismo, incluye mejoras visuales opcionales para el plugin independiente de asistencia (Attendance)."
                 }
             }
         }}
