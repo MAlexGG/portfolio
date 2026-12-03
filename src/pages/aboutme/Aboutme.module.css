@@ -66,13 +66,13 @@
     }
     .txtTitle{
         font-size: var(--font-xsmall);
-        z-index: -1;
     }
     .txtParagraph, .btTools{
         font-size: var(--font-xxxsmall);
     }
     .txtMain{
         color: var(--color-main);
+        z-index: -1;
     }
 }
 

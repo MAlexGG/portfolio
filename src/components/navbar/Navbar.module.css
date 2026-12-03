@@ -7,6 +7,7 @@
     background-color: var(--color-main);
     position: fixed;
     z-index: 1;
+    gap: 10px;
 }
 
 .dark{
@@ -23,12 +24,5 @@
     .ctNav{
         justify-content: center;
         padding-top: 50px;
-        gap: 30px;
-    }
-}
-
-@media (max-width: 992px) {
-    .ctNav{
-        gap: 30px;
     }
 }

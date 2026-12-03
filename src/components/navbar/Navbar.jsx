@@ -24,7 +24,6 @@ function Navbar({background}) {
         <div className={styles.ctLangToggle}>
           <LangToggle/>
         </div>
-        
     </nav>
   )
 }
